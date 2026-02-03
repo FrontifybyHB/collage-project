@@ -1,0 +1,75 @@
+.explanation-list {
+    background: white;
+    border-radius: 20px;
+    padding: 30px;
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.1);
+    margin: 30px 0;
+    animation: fadeIn 0.7s ease 0.3s both;
+}
+
+.explanation-list h3 {
+    color: #1F2937;
+    margin-bottom: 15px;
+    font-size: 22px;
+}
+
+.explanation-intro {
+    color: #6B7280;
+    margin-bottom: 25px;
+    font-size: 15px;
+}
+
+.explanations {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.explanation-card {
+    display: flex;
+    gap: 15px;
+    padding: 20px;
+    background: linear-gradient(135deg, #F3F4F6 0%, #E5E7EB 100%);
+    border-radius: 12px;
+    border-left: 4px solid #3B82F6;
+    transition: all 0.3s ease;
+    animation: slideIn 0.5s ease;
+}
+
+@keyframes slideIn {
+    from {
+        opacity: 0;
+        transform: translateX(-20px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+.explanation-card:hover {
+    transform: translateX(5px);
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+}
+
+.explanation-number {
+    flex-shrink: 0;
+    width: 32px;
+    height: 32px;
+    background: #3B82F6;
+    color: white;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: bold;
+    font-size: 14px;
+}
+
+.explanation-text {
+    flex: 1;
+    color: #374151;
+    line-height: 1.6;
+    font-size: 15px;
+}

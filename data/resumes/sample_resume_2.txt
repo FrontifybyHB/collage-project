@@ -1,0 +1,13 @@
+Name: Neha Gupta
+Email: neha.gupta@email.com
+
+EXPERIENCE: 2 years
+
+EDUCATION: M.Tech in Software Engineering
+
+SKILLS: Java (Intermediate), Microservices (Beginner), REST API (Intermediate), Python (Expert), Machine Learning (Intermediate)
+
+CERTIFICATIONS: Azure Fundamentals
+
+SUMMARY
+Junior developer with strong academic background and growing industry experience.

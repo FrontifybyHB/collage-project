@@ -1,0 +1,40 @@
+{
+  "jobRole": "Backend Java Developer",
+  "rules": {
+    "skillRule": {
+      "requiredSkills": ["Java", "Spring Boot", "Microservices", "REST API", "SQL"],
+      "maxScore": 50,
+      "weight": 1.0
+    },
+    "experienceRule": {
+      "minYears": 2,
+      "idealYears": 5,
+      "maxScore": 30,
+      "weight": 1.0
+    },
+    "educationRule": {
+      "maxScore": 10,
+      "weight": 1.0,
+      "educationScores": {
+        "PhD": 10,
+        "M.Tech": 9,
+        "MBA": 9,
+        "M.Sc": 8,
+        "B.Tech": 7,
+        "B.E": 7,
+        "B.Sc": 6,
+        "Diploma": 4
+      }
+    },
+    "certificationRule": {
+      "valuedCertifications": ["AWS", "Azure", "Oracle", "Spring", "Java"],
+      "pointsPerCertification": 5,
+      "maxScore": 10,
+      "weight": 0.8
+    }
+  },
+  "shortlistingCriteria": {
+    "minimumScore": 50,
+    "topCandidates": 5
+  }
+}

@@ -1,0 +1,13 @@
+Name: Karthik Iyer
+Email: karthik@email.com
+
+EXPERIENCE: 7 years
+
+EDUCATION: B.Tech
+
+SKILLS: Java (Expert), Spring Boot (Expert), Microservices (Expert), REST API (Expert), SQL (Expert), Kubernetes (Intermediate)
+
+CERTIFICATIONS: AWS Solutions Architect, Spring Professional, Oracle Certified Java Programmer
+
+SUMMARY
+Senior backend engineer with extensive experience in distributed systems and cloud architecture.

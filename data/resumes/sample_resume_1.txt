@@ -1,0 +1,27 @@
+Name: Arjun Mehta
+Email: arjun.mehta@email.com
+Phone: +91-9876543210
+
+PROFESSIONAL SUMMARY
+Experienced software developer with 4 years of expertise in building scalable enterprise applications.
+
+EXPERIENCE: 4 years
+
+EDUCATION
+B.Tech in Computer Science Engineering
+ABC Institute of Technology, 2019
+
+SKILLS: Java (Expert), Spring Boot (Expert), REST API (Intermediate), SQL (Intermediate), Docker (Beginner)
+
+CERTIFICATIONS: AWS Certified Developer, Oracle Java SE 11 Certification
+
+WORK EXPERIENCE
+Senior Software Engineer at Tech Corp (2021-Present)
+- Developed microservices using Spring Boot
+- Designed RESTful APIs for mobile applications
+- Optimized database queries for better performance
+
+Software Engineer at StartupXYZ (2019-2021)
+- Built backend services in Java
+- Implemented authentication and authorization
+- Worked with MySQL and PostgreSQL databases

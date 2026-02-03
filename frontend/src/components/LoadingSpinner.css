@@ -1,0 +1,31 @@
+.loading-container {
+    text-align: center;
+    padding: 60px 20px;
+}
+
+.spinner {
+    width: 80px;
+    height: 80px;
+    border: 8px solid #E5E7EB;
+    border-top-color: #3B82F6;
+    border-radius: 50%;
+    margin: 0 auto 30px;
+    animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+.loading-container h3 {
+    color: #1F2937;
+    margin-bottom: 10px;
+    font-size: 24px;
+}
+
+.loading-container p {
+    color: #6B7280;
+    font-size: 16px;
+}

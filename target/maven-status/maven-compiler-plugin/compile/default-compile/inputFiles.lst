@@ -1,0 +1,17 @@
+/Users/himanshu/Documents/Collage/resume-shortlisting-engine/src/engine/ScoringEngine.java
+/Users/himanshu/Documents/Collage/resume-shortlisting-engine/src/model/Skill.java
+/Users/himanshu/Documents/Collage/resume-shortlisting-engine/src/com/resume/dto/ScoreResponse.java
+/Users/himanshu/Documents/Collage/resume-shortlisting-engine/src/model/Candidate.java
+/Users/himanshu/Documents/Collage/resume-shortlisting-engine/src/model/ScoreReport.java
+/Users/himanshu/Documents/Collage/resume-shortlisting-engine/src/com/resume/dto/ResumeRequest.java
+/Users/himanshu/Documents/Collage/resume-shortlisting-engine/src/com/resume/ResumeApplication.java
+/Users/himanshu/Documents/Collage/resume-shortlisting-engine/src/Main.java
+/Users/himanshu/Documents/Collage/resume-shortlisting-engine/src/rules/Rule.java
+/Users/himanshu/Documents/Collage/resume-shortlisting-engine/src/com/resume/config/CorsConfig.java
+/Users/himanshu/Documents/Collage/resume-shortlisting-engine/src/rules/EducationRule.java
+/Users/himanshu/Documents/Collage/resume-shortlisting-engine/src/rules/ExperienceRule.java
+/Users/himanshu/Documents/Collage/resume-shortlisting-engine/src/com/resume/service/ScoringService.java
+/Users/himanshu/Documents/Collage/resume-shortlisting-engine/src/com/resume/controller/ResumeController.java
+/Users/himanshu/Documents/Collage/resume-shortlisting-engine/src/parser/ResumeParser.java
+/Users/himanshu/Documents/Collage/resume-shortlisting-engine/src/rules/SkillRule.java
+/Users/himanshu/Documents/Collage/resume-shortlisting-engine/src/rules/CertificationRule.java

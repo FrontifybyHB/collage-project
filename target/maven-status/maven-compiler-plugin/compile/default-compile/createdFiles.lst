@@ -1,0 +1,10 @@
+rules/Rule.class
+model/ScoreReport.class
+com/resume/ResumeApplication.class
+model/Candidate.class
+com/resume/dto/ResumeRequest.class
+com/resume/dto/ScoreResponse$CandidateInfo.class
+engine/ScoringEngine.class
+model/Skill.class
+com/resume/dto/ScoreResponse.class
+com/resume/dto/ScoreResponse$ScoreDetail.class
